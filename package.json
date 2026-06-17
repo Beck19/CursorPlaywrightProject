@@ -1,0 +1,27 @@
+{
+  "name": "cursor-playwright-project",
+  "version": "1.0.0",
+  "description": "Playwright POM E2E tests for Sauce Demo e-commerce site",
+  "scripts": {
+    "test": "node scripts/run-tests.js all",
+    "test:all": "node scripts/run-tests.js all",
+    "test:happy": "node scripts/run-tests.js happy",
+    "test:unhappy": "node scripts/run-tests.js unhappy",
+    "test:login": "node scripts/run-tests.js login",
+    "test:inventory": "node scripts/run-tests.js inventory",
+    "test:product-detail": "node scripts/run-tests.js product-detail",
+    "test:cart": "node scripts/run-tests.js cart",
+    "test:checkout": "node scripts/run-tests.js checkout",
+    "test:navigation": "node scripts/run-tests.js navigation",
+    "test:access-control": "node scripts/run-tests.js access-control",
+    "test:user-flows": "node scripts/run-tests.js user-flows",
+    "test:headed": "playwright test --headed",
+    "test:visual": "node scripts/run-visual.js",
+    "test:ui": "playwright test --ui",
+    "postinstall": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "dotenv": "^16.5.0"
+  }
+}

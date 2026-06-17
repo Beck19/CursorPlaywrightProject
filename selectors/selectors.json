@@ -1,0 +1,70 @@
+{
+  "login": {
+    "username": "[data-test=\"username\"]",
+    "password": "[data-test=\"password\"]",
+    "loginButton": "[data-test=\"login-button\"]",
+    "errorMessage": "[data-test=\"error\"]",
+    "credentialsContainer": ".login_credentials"
+  },
+  "storeFront": {
+    "inventoryList": ".inventory_list",
+    "inventoryItem": ".inventory_item",
+    "inventoryItemName": ".inventory_item_name",
+    "inventoryItemPrice": ".inventory_item_price",
+    "productSortDropdown": "[data-test=\"product-sort-container\"]",
+    "productTitleLink": "[data-test=\"item-{itemId}-title-link\"]"
+  },
+  "productDetail": {
+    "backToProductsButton": "[data-test=\"back-to-products\"]",
+    "productName": ".inventory_details_name",
+    "productDescription": ".inventory_details_desc",
+    "productPrice": ".inventory_details_price",
+    "productImage": ".inventory_details_img",
+    "addToCartButton": "[data-test=\"add-to-cart\"]",
+    "removeButton": "[data-test=\"remove\"]"
+  },
+  "cart": {
+    "cartList": ".cart_list",
+    "cartItem": ".cart_item",
+    "cartItemName": ".inventory_item_name",
+    "cartQuantity": ".cart_quantity",
+    "checkoutButton": "[data-test=\"checkout\"]",
+    "continueShoppingButton": "[data-test=\"continue-shopping\"]",
+    "removeButton": "[data-test=\"remove-{productId}\"]"
+  },
+  "checkout": {
+    "firstName": "[data-test=\"firstName\"]",
+    "lastName": "[data-test=\"lastName\"]",
+    "postalCode": "[data-test=\"postalCode\"]",
+    "continueButton": "[data-test=\"continue\"]",
+    "cancelButton": "[data-test=\"cancel\"]",
+    "finishButton": "[data-test=\"finish\"]",
+    "completeHeader": "[data-test=\"complete-header\"]",
+    "completeText": "[data-test=\"complete-text\"]",
+    "backHomeButton": "[data-test=\"back-to-products\"]",
+    "summaryInfoLabel": "[data-test=\"payment-info-label\"]",
+    "summaryShippingLabel": "[data-test=\"shipping-info-label\"]",
+    "summaryTotalLabel": "[data-test=\"total-info-label\"]",
+    "summarySubtotalLabel": "[data-test=\"subtotal-label\"]",
+    "summaryTaxLabel": "[data-test=\"tax-label\"]",
+    "summaryTotalLabelValue": "[data-test=\"total-label\"]",
+    "errorContainer": "[data-test=\"error\"]",
+    "errorButton": "[data-test=\"error-button\"]"
+  },
+  "profile": {
+    "menuButton": "#react-burger-menu-btn",
+    "menuPanel": ".bm-menu",
+    "menuCloseButton": "#react-burger-cross-btn",
+    "allItemsLink": "#inventory_sidebar_link",
+    "aboutLink": "#about_sidebar_link",
+    "logoutLink": "#logout_sidebar_link",
+    "resetAppStateLink": "#reset_sidebar_link"
+  },
+  "common": {
+    "cartLink": ".shopping_cart_link",
+    "cartBadge": ".shopping_cart_badge",
+    "addToCartButton": "[data-test=\"add-to-cart-{productId}\"]",
+    "removeFromInventoryButton": "[data-test=\"remove-{productId}\"]",
+    "pageTitle": ".title"
+  }
+}
